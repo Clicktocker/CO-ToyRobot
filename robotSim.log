@@ -1,0 +1,100 @@
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Started Apllication
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Reading line 1 of input file
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Calling handler for command: [RIGHT]
+2026-04-25 14:29:16,765 [CONTROLLER] [WARNING] Command skipped, robot not placed yet
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Reading line 2 of input file
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Calling handler for command: [LEFT]
+2026-04-25 14:29:16,765 [CONTROLLER] [WARNING] Command skipped, robot not placed yet
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Reading line 3 of input file
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Calling handler for command: [MOVE]
+2026-04-25 14:29:16,765 [CONTROLLER] [WARNING] Command skipped, robot not placed yet
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Reading line 4 of input file
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Calling handler for command: [PLACE]
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Validating Place command inputs: PLACE 2,4,EAST
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Place parameters passed validation
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Validating position within range
+2026-04-25 14:29:16,765 [CONTROLLER] [INFO] Position validated within range
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot Instantiated at position: [2 4]
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Place command complete
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reading line 5 of input file
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Calling handler for command: [LEFT]
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command robot to turn left
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot turning to left
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot now facing NORTH
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reading line 6 of input file
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Calling handler for command: [RIGHT]
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command robot to turn right
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot turning to right
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot now facing EAST
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reading line 7 of input file
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Calling handler for command: [MOVE]
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Fetching current state of robot
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Reporting position to controller: [2 4] facing EAST
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Validating position within range
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Position validated within range
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Commanding robot to move
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot driving forward, new position: [3 4] facing EAST
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reading line 8 of input file
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Calling handler for command: [MOVE]
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Fetching current state of robot
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Reporting position to controller: [3 4] facing EAST
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Validating position within range
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Position validated within range
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Commanding robot to move
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Robot driving forward, new position: [4 4] facing EAST
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reading line 9 of input file
+2026-04-25 14:29:16,766 [CONTROLLER] [WARNING] Line not an expected command type
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reading line 10 of input file
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Calling handler for command: [REPORT]
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Getting position data from robot
+2026-04-25 14:29:16,766 [ ROBOTSIM ] [INFO] Reporting position to controller: [4 4] facing EAST
+2026-04-25 14:29:16,766 [CONTROLLER] [INFO] Reporting position data to user
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 11 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [PLACE]
+2026-04-25 14:29:16,767 [CONTROLLER] [WARNING] Skipped command. Robot already placed
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 12 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [MOVE]
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Fetching current state of robot
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Reporting position to controller: [4 4] facing EAST
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Validating position within range
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Position validated within range
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Commanding robot to move
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Robot driving forward, new position: [5 4] facing EAST
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 13 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [RIGHT]
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Command robot to turn right
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Robot turning to right
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Robot now facing SOUTH
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 14 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [REPORT]
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Getting position data from robot
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Reporting position to controller: [5 4] facing SOUTH
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reporting position data to user
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 15 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [MOVE]
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Fetching current state of robot
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Reporting position to controller: [5 4] facing SOUTH
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Validating position within range
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Position validated within range
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Commanding robot to move
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Robot driving forward, new position: [5 3] facing SOUTH
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 16 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [REPORT]
+2026-04-25 14:29:16,767 [CONTROLLER] [WARNING] Command failed validation
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reading line 17 of input file
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Calling handler for command: [REPORT]
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Command validated for processing
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Getting position data from robot
+2026-04-25 14:29:16,767 [ ROBOTSIM ] [INFO] Reporting position to controller: [5 3] facing SOUTH
+2026-04-25 14:29:16,767 [CONTROLLER] [INFO] Reporting position data to user
+2026-04-25 14:29:16,768 [CONTROLLER] [INFO] Application finished
+

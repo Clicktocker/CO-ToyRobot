@@ -1,0 +1,17 @@
+RIGHT
+LEFT
+MOVE
+PLACE 2,4,EAST
+LEFT
+RIGHT
+MOVE
+MOVE
+fake
+report
+PLACE 0,1,WEST
+MOVE
+RIGHT
+REPORT
+MOVE
+report ab
+report
